@@ -7398,6 +7398,12 @@
     "description": "Disk Usage/Free Utility - a better 'df' alternative"
   },
   {
+    "name": "MLX Stack",
+    "repo": "mukhanov/mlx-stack",
+    "category": "ai",
+    "description": "Menu-bar app that runs local MLX and GGUF models and serves them to coding agents over localhost APIs"
+  },
+  {
     "name": "Mullvad VPN",
     "repo": "mullvad/mullvadvpn-app",
     "category": "network",
